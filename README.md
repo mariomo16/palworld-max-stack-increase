@@ -42,3 +42,30 @@ Palworld mod that increases the maximum stack size of items, with separate versi
 - `source/MaxStackIncrease_P/` contains the modified assets for `MaxStackIncrease`
 - `source/MaxStackIncreaseExtended_P/` contains the modified assets for `MaxStackIncreaseExtended`
 - `source/Pal/` contains the original, unmodified game assets
+
+## Generate Mappings.usmap
+
+To generate a `Mappings.usmap` file for the current Palworld version:
+
+1. Download [UE4SS Prepackaged](https://www.nexusmods.com/palworld/mods/1121).
+2. Copy the `ue4ss` folder and `dwmapi.dll` into the game's `Pal/Binaries/Win64/` directory.
+3. Open `ue4ss/UE4SS-settings.ini` and update the following settings:
+
+```ini
+[EngineVersionOverride]
+MajorVersion = 5
+MinorVersion = 1
+
+[Debug]
+ConsoleEnabled = 1
+GuiConsoleEnabled = 1
+GuiConsoleVisible = 1
+
+GraphicsAPI = dx11
+```
+
+4. Launch Palworld.
+5. Open the UE4SS interface and navigate to `Dumpers`.
+6. Click `Generate .usmap file UnrealMappingsDumper by OutTheShade`.
+
+The generated `Mappings.usmap` file will be saved inside the `ue4ss` directory.
