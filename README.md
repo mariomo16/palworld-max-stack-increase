@@ -2,6 +2,10 @@
 
 Palworld mod that increases the maximum stack size of items, with separate versions for different stack-size configurations.
 
+**Steam Workshop:**
+- [Max Stack Increase](https://steamcommunity.com/sharedfiles/filedetails/?id=3779750861)
+- [Max Stack Increase Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=3781594756)
+
 ## Required Tools
 
 - [UAssetGUI](https://github.com/atenfyr/UAssetGUI/releases/latest)
